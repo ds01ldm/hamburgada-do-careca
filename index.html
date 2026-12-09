@@ -93,43 +93,35 @@
     </div>
 
     <div class="w-full max-w-2xl flex items-center justify-center my-auto">
-      <!-- Montagem camada por camada do hambúrguer -->
       <div class="burger-stack-anim w-52 sm:w-64 flex flex-col items-center justify-end h-60 relative">
         <svg viewBox="0 0 220 210" class="w-full h-full overflow-visible" aria-label="Hambúrguer montando camada por camada">
-          <!-- Prato / base -->
           <ellipse cx="110" cy="188" rx="84" ry="12" fill="#e4e4e7" stroke="#d4d4d8" stroke-width="2" />
 
-          <!-- Camada 1: Pão base -->
           <g class="layer-drop layer-1">
             <path d="M36 164 H184 V175 C184 182 176 186 164 186 H56 C44 186 36 182 36 175 Z" fill="#d97706" stroke="#92400e" stroke-width="2" />
             <path d="M44 177 H176" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" />
           </g>
 
-          <!-- Camada 2: Carne bovina -->
           <g class="layer-drop layer-2">
             <rect x="34" y="144" width="152" height="20" rx="10" fill="#5c2c16" stroke="#3b190a" stroke-width="2" />
             <path d="M48 151 Q72 156 96 150 T144 152 T172 150" fill="none" stroke="#7c3f22" stroke-width="2" stroke-linecap="round" />
           </g>
 
-          <!-- Camada 3: Queijo cheddar derretendo -->
           <g class="layer-drop layer-3">
             <path d="M32 135 H188 L178 145 L164 154 L152 145 L118 145 L106 156 L94 145 L42 145 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.8" stroke-linejoin="round" />
           </g>
 
-          <!-- Camada 4: Bacon crocante -->
           <g class="layer-drop layer-4">
             <path d="M38 124 Q58 117 78 125 T118 125 T158 125 T182 123 L178 134 Q156 137 136 131 T96 132 T56 133 L36 131 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.6" />
             <path d="M46 128 Q68 123 90 128 T134 128 T172 127" fill="none" stroke="#fca5a5" stroke-width="2" stroke-linecap="round" />
           </g>
 
-          <!-- Camada 5: Alface e tomate -->
           <g class="layer-drop layer-5">
             <path d="M34 114 Q48 105 64 114 T94 114 T124 114 T154 114 T186 114 L180 123 H40 Z" fill="#22c55e" stroke="#15803d" stroke-width="1.6" />
             <ellipse cx="78" cy="116" rx="18" ry="4.5" fill="#ef4444" />
             <ellipse cx="144" cy="116" rx="18" ry="4.5" fill="#ef4444" />
           </g>
 
-          <!-- Camada 6: Pão superior com gergelim -->
           <g class="layer-drop layer-6">
             <path d="M35 106 C35 64, 68 42, 110 42 C152 42, 185 64, 185 106 Z" fill="#f59e0b" stroke="#b45309" stroke-width="2" />
             <path d="M52 72 C72 52, 108 48, 134 54" fill="none" stroke="#fde68a" stroke-width="4" stroke-linecap="round" opacity="0.75" />
@@ -190,6 +182,78 @@
 
     <!-- SEÇÃO: HAMBÚRGUERES -->
     <section id="sec-burgers" class="space-y-6">
+
+      <!-- PROMOÇÃO DE QUARTA-FEIRA (ATIVA AUTOMATICAMENTE TODA QUARTA) -->
+      <div id="wednesday-promo-active" data-item="Combo Quarta: Clássico + Do Chef" class="hidden bg-gradient-to-br from-red-950 via-zinc-900 to-amber-950/50 border-2 border-amber-500 rounded-2xl p-5 shadow-xl shadow-amber-500/10 relative transition-colors duration-300">
+        <span class="item-badge hidden absolute top-3 right-3 bg-emerald-500 text-black text-xs font-black px-2.5 py-1 rounded-full shadow z-10">+1</span>
+
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="bg-red-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider animate-pulse">
+            🔥 Só Hoje • Quarta-feira
+          </span>
+          <span class="bg-amber-500 text-black text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">
+            Economize R$ 10,00
+          </span>
+        </div>
+
+        <h3 class="text-xl sm:text-2xl font-black text-white uppercase tracking-tight">
+          O Careca Enlouqueceu! 🤯🍔
+        </h3>
+        <p class="text-xs sm:text-sm text-amber-300 font-bold mt-0.5">
+          2 Hambúrgueres por apenas R$ 50,00 (1 Clássico + 1 Do Chef)
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-3 bg-zinc-950/80 border border-zinc-800/90 rounded-xl p-3 text-xs">
+          <div>
+            <p class="font-extrabold text-amber-400">1x Hambúrguer Clássico</p>
+            <p class="text-zinc-400 mt-0.5 leading-relaxed">
+              Pão brioche, hambúrguer bovino 150g, tomate, alface, queijo mussarela e maionese da casa.
+            </p>
+          </div>
+          <div class="sm:border-l sm:border-zinc-800 sm:pl-3 pt-2 sm:pt-0 border-t sm:border-t-0 border-zinc-800">
+            <p class="font-extrabold text-amber-400">1x Hambúrguer do Chef</p>
+            <p class="text-zinc-400 mt-0.5 leading-relaxed">
+              Pão brioche, hambúrguer bovino 150g, tomate, alface, mussarela, gorgonzola, cebola caramelizada, bacon e maionese da casa.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-3 text-xs text-amber-400 font-semibold flex items-center gap-1">
+          <i class="fa-solid fa-utensils"></i> Ambos acompanham fritas
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-zinc-800/80 flex items-center justify-between gap-2">
+          <div>
+            <span class="text-xs text-zinc-400 line-through block">De R$ 60,00</span>
+            <span class="text-2xl font-black text-amber-400">R$ 50,00</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button type="button" onclick="removeItemByName('Combo Quarta: Clássico + Do Chef', event)" class="item-remove hidden bg-zinc-800 hover:bg-rose-500/20 text-zinc-300 hover:text-rose-400 border border-zinc-700 font-bold px-3 py-2 rounded-xl text-xs transition active:scale-95">
+              Remover
+            </button>
+            <button type="button" onclick="addToCart('Combo Quarta: Clássico + Do Chef', 50.00, event)" class="bg-amber-500 hover:bg-amber-400 text-black font-black px-4 py-2.5 rounded-xl text-xs sm:text-sm transition flex items-center gap-1.5 shadow-lg shadow-amber-500/20 active:scale-95">
+              <i class="fa-solid fa-plus"></i> Pegar Promo
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- AVISO DA PROMO NOS OUTROS DIAS DA SEMANA -->
+      <div id="wednesday-promo-teaser" class="hidden bg-zinc-900/80 border border-amber-500/30 rounded-xl p-3.5 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span class="bg-amber-500/15 text-amber-400 border border-amber-500/30 w-9 h-9 rounded-lg flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-fire"></i>
+          </span>
+          <div>
+            <p class="text-xs font-extrabold text-amber-400 uppercase">Promoção Toda Quarta-Feira</p>
+            <p class="text-xs text-zinc-300">1 Hambúrguer Clássico + 1 Hambúrguer do Chef por <strong class="text-white">R$ 50,00</strong>!</p>
+          </div>
+        </div>
+        <span class="text-[10px] font-bold text-zinc-400 bg-zinc-950 px-2.5 py-1 rounded-full border border-zinc-800 shrink-0">
+          Toda Quarta
+        </span>
+      </div>
+
       <div class="flex items-center justify-between">
         <div>
           <h2 class="text-xl font-bold text-white flex items-center gap-2">
@@ -397,7 +461,7 @@
       </div>
     </section>
 
-    <p class="text-[11px] text-zinc-600 text-center mt-8">Hamburgada do Careca • v5</p>
+    <p class="text-[11px] text-zinc-600 text-center mt-8">Hamburgada do Careca • v6</p>
   </main>
 
   <!-- BARRA DO CARRINHO -->
@@ -561,6 +625,7 @@
     };
 
     const BURGER_NAMES = [
+      'Combo Quarta: Clássico + Do Chef',
       'Hambúrguer do Chef',
       'Hambúrguer do Careca',
       'Hambúrguer Clássico',
@@ -568,6 +633,7 @@
     ];
 
     const itemThemes = {
+      'Combo Quarta: Clássico + Do Chef': { label: '🔥 Quarta Maluca: Clássico + Chef', border: 'border-red-500', pill: 'bg-red-600 text-white' },
       'Hambúrguer do Chef': { label: '🧀 Gorgonzola + Bacon + Cebola', border: 'border-amber-400', pill: 'bg-amber-500 text-black' },
       'Hambúrguer do Careca': { label: '🥓 Cheddar + Bacon do Careca', border: 'border-orange-400', pill: 'bg-orange-500 text-black' },
       'Hambúrguer Clássico': { label: '🍔 Clássico Brioche + Maionese', border: 'border-yellow-400', pill: 'bg-yellow-400 text-black' },
@@ -784,6 +850,15 @@
       return null;
     }
 
+    function updateWednesdayPromo() {
+      const isWednesday = new Date().getDay() === 3; // 3 = Quarta-feira
+      const activeCard = document.getElementById('wednesday-promo-active');
+      const teaserCard = document.getElementById('wednesday-promo-teaser');
+
+      if (activeCard) activeCard.classList.toggle('hidden', !isWednesday);
+      if (teaserCard) teaserCard.classList.toggle('hidden', isWednesday);
+    }
+
     function updateOpenStatus() {
       const now = new Date();
       const day = now.getDay();
@@ -818,9 +893,11 @@
     function playVibe(name, event, isAdd = true) {
       const card = getCardByName(name);
       const theme = itemThemes[name] || { label: isAdd ? '✓ Adicionado' : '− Removido', border: 'border-amber-400', pill: 'bg-amber-500 text-black' };
+      const isPromoCard = name === 'Combo Quarta: Clássico + Do Chef';
+      const defaultBorder = isPromoCard ? 'border-amber-500' : 'border-zinc-800';
 
       if (card) {
-        card.classList.remove('card-bump', 'border-zinc-800');
+        card.classList.remove('card-bump', defaultBorder);
         card.classList.add(theme.border);
         void card.offsetWidth;
         card.classList.add('card-bump');
@@ -834,7 +911,7 @@
 
         setTimeout(() => {
           card.classList.remove(theme.border, 'card-bump');
-          card.classList.add('border-zinc-800');
+          card.classList.add(defaultBorder);
         }, 550);
       }
 
@@ -1154,6 +1231,7 @@
       window.open("https://api.whatsapp.com/send?phone=555198163012&text=" + encoded, "_blank");
     }
 
+    updateWednesdayPromo();
     updateOpenStatus();
     startIntroTimer();
   </script>
