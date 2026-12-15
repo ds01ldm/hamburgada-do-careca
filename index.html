@@ -254,13 +254,13 @@
         </span>
       </div>
 
-      <!-- PROMOÇÃO 2X HAMBÚRGUER DO CARECA (FOTO) -->
-      <div id="careca-double-promo-active" data-item="Combo: 2x Hambúrguer do Careca" class="bg-gradient-to-br from-red-950 via-zinc-900 to-amber-950/50 border-2 border-amber-500 rounded-2xl p-5 shadow-xl shadow-amber-500/10 relative transition-colors duration-300">
+      <!-- PROMOÇÃO 2X HAMBÚRGUER DO CARECA (SÓ SEXTA-FEIRA) -->
+      <div id="careca-double-promo-active" data-item="Combo: 2x Hambúrguer do Careca" class="hidden bg-gradient-to-br from-red-950 via-zinc-900 to-amber-950/50 border-2 border-amber-500 rounded-2xl p-5 shadow-xl shadow-amber-500/10 relative transition-colors duration-300">
         <span class="item-badge hidden absolute top-3 right-3 bg-emerald-500 text-black text-xs font-black px-2.5 py-1 rounded-full shadow z-10">+1</span>
 
         <div class="flex flex-wrap items-center gap-2 mb-2">
           <span class="bg-red-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider animate-pulse">
-            🔥 Promo Especial • Peça Já o Seu!
+            🔥 Só Hoje • Sexta-feira
           </span>
           <span class="bg-amber-500 text-black text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">
             Economize R$ 10,00
@@ -900,12 +900,16 @@
     }
 
     function updateWednesdayPromo() {
-      const isWednesday = new Date().getDay() === 3; // 3 = Quarta-feira
+      const day = new Date().getDay();
+      const isWednesday = day === 3; // 3 = Quarta-feira
+      const isFriday = day === 5; // 5 = Sexta-feira
       const activeCard = document.getElementById('wednesday-promo-active');
       const teaserCard = document.getElementById('wednesday-promo-teaser');
+      const fridayCard = document.getElementById('careca-double-promo-active');
 
       if (activeCard) activeCard.classList.toggle('hidden', !isWednesday);
       if (teaserCard) teaserCard.classList.toggle('hidden', isWednesday);
+      if (fridayCard) fridayCard.classList.toggle('hidden', !isFriday);
     }
 
     function updateOpenStatus() {
